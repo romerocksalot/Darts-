@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>dubbeltje</title>
     <meta name="description" content="Dartscores bijhouden: 501 of 301, met z'n tweeën of tegen Appie." />
-    <meta name="theme-color" content="#291757" />
+    <meta name="theme-color" content="#261758" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="dubbeltje" />
@@ -19,8 +19,8 @@
       try { if (localStorage.getItem('darts-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
     </script>
     <style id="expo-reset">
-      :root { --bg: #110925; color-scheme: dark; }
-      :root[data-theme=light] { --bg: #F2EFFB; color-scheme: light; }
+      :root { --bg: #0D081F; color-scheme: dark; }
+      :root[data-theme=light] { --bg: #F6F2FF; color-scheme: light; }
       html, body { height: 100%; background: var(--bg); }
       body { margin: 0; overflow: hidden; }
       #root { display: flex; height: 100%; flex: 1; }
@@ -42,6 +42,6 @@
       // Vraagt de browser om uitslagen niet zomaar op te ruimen.
       if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
     </script>
-  <script src="/Darts-/app/_expo/static/js/web/index-d305f5779b8a5c0f67462ba3f2fa8e33.js" defer></script>
+  <script src="/Darts-/app/_expo/static/js/web/index-61c22b17f7cd57f69f0370a6a4792a34.js" defer></script>
 </body>
 </html>
