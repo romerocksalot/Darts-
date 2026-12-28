@@ -3,26 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Darts</title>
+    <title>dubbeltje</title>
     <meta name="description" content="Dartscores bijhouden: 501 of 301, met z'n tweeën of tegen Appie." />
-    <meta name="theme-color" content="#F2F2F7" />
+    <meta name="theme-color" content="#291757" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Darts" />
-    <meta property="og:title" content="Darts" />
+    <meta name="apple-mobile-web-app-title" content="dubbeltje" />
+    <meta property="og:title" content="dubbeltje" />
     <meta property="og:description" content="Dartscores bijhouden: 501 of 301, met z'n tweeën of tegen Appie." />
-    <meta property="og:image" content="https://romerocksalot.github.io/Darts-/app/icon-glas.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/Darts-/app/icon-glas-180.png" />
+    <meta property="og:image" content="https://romerocksalot.github.io/Darts-/app/icon-d.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/Darts-/app/icon-d-180.png" />
     <link rel="manifest" href="manifest.json" />
     <script>
-      // Zelf gekozen lichte of donkere stand, vóór het eerste beeld
-      try { var theme = localStorage.getItem('darts-theme'); if (theme) document.documentElement.dataset.theme = theme; } catch (e) {}
+      // Zelf gekozen dagstand, vóór het eerste beeld
+      try { if (localStorage.getItem('darts-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
     </script>
     <style id="expo-reset">
-      :root { --bg: #F2F2F7; color-scheme: light; }
-      @media (prefers-color-scheme: dark) { :root { --bg: #0E1220; color-scheme: dark; } }
-      :root[data-theme=light] { --bg: #F2F2F7; color-scheme: light; }
-      :root[data-theme=dark] { --bg: #0E1220; color-scheme: dark; }
+      :root { --bg: #110925; color-scheme: dark; }
+      :root[data-theme=light] { --bg: #F2EFFB; color-scheme: light; }
       html, body { height: 100%; background: var(--bg); }
       body { margin: 0; overflow: hidden; }
       #root { display: flex; height: 100%; flex: 1; }
@@ -44,6 +42,6 @@
       // Vraagt de browser om uitslagen niet zomaar op te ruimen.
       if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
     </script>
-  <script src="/Darts-/app/_expo/static/js/web/index-75b39c71e1dae8d2135f2f7d16af25c3.js" defer></script>
+  <script src="/Darts-/app/_expo/static/js/web/index-e64d65917f5041272c4c2051ff4bdbcd.js" defer></script>
 </body>
 </html>

@@ -1,17 +1,20 @@
 // Gemaakt door scripts/build-web.js. Bewaart de hele app op het toestel, zodat hij zonder internet start.
 const PREFIX = 'darts-app-';
-const CACHE = PREFIX + "e3f60dc1de3c";
+const CACHE = PREFIX + "e2b8c2ed3a8a";
 const FILES = [
   "180.mp3",
-  "_expo/static/js/web/index-75b39c71e1dae8d2135f2f7d16af25c3.js",
+  "_expo/static/js/web/index-e64d65917f5041272c4c2051ff4bdbcd.js",
   "assets/assets/board-large.06da6e2d64895acad3f4ce66b1f0fc03.webp",
   "assets/assets/board.0b21538e84e335e08035fd64a7b0967b.png",
   "assets/assets/dart-shadow.d3cb40c1c9c0a4eaa90da8db833c69ec.png",
+  "assets/assets/logo.7d2299b30cc00d954f281ddbeb487a84.png",
   "assets/assets/shine.975158caaecc0d58200c9bfaf8694632.png",
   "assets/assets/steel-dart-large.1ceeb4e213de076700e7c394df472ab7.webp",
   "assets/assets/steel-dart.04307f6457ffb24c119f6e67ad427388.png",
   "assets/assets/target.3678c6cb641cee03c294c7dd6f3fbf37.png",
   "favicon.ico",
+  "icon-d-180.png",
+  "icon-d.png",
   "icon-glas-180.png",
   "icon-glas.png",
   "./",
