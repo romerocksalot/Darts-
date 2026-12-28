@@ -19,9 +19,9 @@
       try { if (localStorage.getItem('darts-theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
     </script>
     <style id="expo-reset">
-      :root { --bg: #0D081F; color-scheme: dark; }
-      :root[data-theme=light] { --bg: #F6F2FF; color-scheme: light; }
-      html, body { height: 100%; background: var(--bg); }
+      :root { --top: #261758; color-scheme: dark; }
+      :root[data-theme=light] { --top: #E5DAFF; color-scheme: light; }
+      html, body { height: 100%; background: var(--top); }
       body { margin: 0; overflow: hidden; }
       #root { display: flex; height: 100%; flex: 1; }
       * { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
@@ -42,6 +42,6 @@
       // Vraagt de browser om uitslagen niet zomaar op te ruimen.
       if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {});
     </script>
-  <script src="/Darts-/app/_expo/static/js/web/index-17a0d89be0b29025be92ffaf727e32ed.js" defer></script>
+  <script src="/Darts-/app/_expo/static/js/web/index-d5046e0d5dc0917b3c0b74a4645a0032.js" defer></script>
 </body>
 </html>
